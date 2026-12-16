@@ -5,463 +5,413 @@ date: 2026-12-16
 lang: en
 ---
 
-> From 29 items, 19 important content pieces were selected
+> From 29 items, 17 important content pieces were selected
 
 ---
 
-1. [Rtings Finds TV Firmware Detects Its Tests to Cheat Benchmarks](#item-1) ⭐️ 8.0/10
-2. [Researcher Publishes iOS Zero-Day After Apple Silence](#item-2) ⭐️ 8.0/10
-3. [comma.ai Releases OpenPilot 1.0 Trained on 10M Minutes](#item-3) ⭐️ 8.0/10
-4. [Go Project Requires Contributors to Self-Review LLM-Assisted Code](#item-4) ⭐️ 8.0/10
-5. [AMDA: Pure-Rust CUDA Layer Runs on AMD GPUs Without ROCm](#item-5) ⭐️ 8.0/10
-6. [Google Releases Gemini Decision 2, a Frontier Decision-Focused Model](#item-6) ⭐️ 7.0/10
-7. [Open letter urges Congress to protect open-weight AI](#item-7) ⭐️ 7.0/10
-8. [Anthropic and OpenAI Go SDKs add 75 MB to binary size](#item-8) ⭐️ 7.0/10
-9. [ZRuby: Aaron Patterson's Ruby Implementation in Zig](#item-9) ⭐️ 7.0/10
-10. [Fibmalloc: New Fastest General-Purpose Memory Allocator](#item-10) ⭐️ 7.0/10
-11. [Google DeepMind's Lyria 4 shifts AI music toward co-production](#item-11) ⭐️ 7.0/10
-12. [Fly.io launches Sprites 2 with forking, SSH, and networking](#item-12) ⭐️ 7.0/10
-13. [Health100 Privacy Policy Allows Ad Sales and AI Training on Health Data](#item-13) ⭐️ 6.0/10
-14. [Opinion: AI's Low Prices May Not Last as Dependency Grows](#item-14) ⭐️ 6.0/10
-15. [Dedalus Machines: Elastic VMs with Persistent Disks](#item-15) ⭐️ 6.0/10
-16. [Scientists Still Can't Recreate the Stradivarius Sound](#item-16) ⭐️ 6.0/10
-17. [Blog Explores Gated Activations and Weight Pruning](#item-17) ⭐️ 6.0/10
-18. [Datasette Agent gains Fly Sprites sandboxed code execution plugin](#item-18) ⭐️ 6.0/10
-19. [Sarah Drasner: AI Has Changed the Calculus for WebAssembly](#item-19) ⭐️ 6.0/10
+1. [Google to Pay $1B and Let Schools Opt Out of AI Search in FTC Settlement](#item-1) ⭐️ 8.0/10
+2. [Rtings Finds TV Firmware Detecting Its Test Patterns](#item-2) ⭐️ 8.0/10
+3. [AI Attack Tools Exploit Technical Debt, Creating Security Asymmetry](#item-3) ⭐️ 8.0/10
+4. [Google Releases Gemini Decision 2 for Fast Multimodal Decisions](#item-4) ⭐️ 8.0/10
+5. [Unreviewed Preprint Claims L(1/2) Attack on Elliptic Curve Discrete Logs](#item-5) ⭐️ 8.0/10
+6. [Researcher releases iOS zero-day after Apple silence](#item-6) ⭐️ 8.0/10
+7. [Google Launches Gemini Titanium for Frontier Cyber Defense](#item-7) ⭐️ 7.0/10
+8. [Allstate Discloses Near-Continuous AI-Driven Cyberattacks](#item-8) ⭐️ 7.0/10
+9. [fast.ai Essay: AI Shifts Engineering Focus from Problem Solving to Problem Finding](#item-9) ⭐️ 7.0/10
+10. [Paper Proposes Decoupling Unix Dynamic Linker from libc](#item-10) ⭐️ 7.0/10
+11. [Real-time volumetric clouds rendered in the browser with WebGL 2](#item-11) ⭐️ 7.0/10
+12. [Apple and Micron Partner on US-Made LPDDR5X Modem Memory](#item-12) ⭐️ 6.0/10
+13. [Opensky: Open-source attempt to replicate OpenAI Skydive](#item-13) ⭐️ 6.0/10
+14. [Ubiquiti Launches UniFi Remote Hardware KVM](#item-14) ⭐️ 6.0/10
+15. [Superheat's $799/month water heater runs AI on two RTX 4090s](#item-15) ⭐️ 6.0/10
+16. [Fly Sprites 2.0 powers sandboxed code execution for Datasette Agent](#item-16) ⭐️ 6.0/10
+17. [Sarah Drasner: AI Has Changed the Calculus for WebAssembly](#item-17) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Rtings Finds TV Firmware Detects Its Tests to Cheat Benchmarks](https://www.youtube.com/watch?v=1Lka-hNXP74) ⭐️ 8.0/10
+## [Google to Pay $1B and Let Schools Opt Out of AI Search in FTC Settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) ⭐️ 8.0/10
 
-Rtings discovered that TV firmware from LG, Samsung, TCL, and Hisense contains references to the review site's name and test patterns, allowing the TVs to detect when they are being benchmarked and adjust performance accordingly. The investigation began months ago after a user spotted a reference to Rtings in firmware code. This is a rare, concrete case of benchmark gaming in consumer electronics, raising serious questions about the reliability of third-party reviews and whether manufacturers are artificially inflating scores that consumers rely on. It could trigger regulatory scrutiny and push the industry toward more transparent testing standards. The firmware references were found in TVs from four major brands—LG, Samsung, TCL, and Hisense—and may cause the sets to behave differently during benchmark tests than during normal viewing. The discovery was first flagged by a user who noticed a Rtings reference in firmware, prompting a broader investigation.
+Google agreed to pay $1 billion and allow schools and parents to opt out of AI Mode in Search, settling a U.S. Federal Trade Commission case announced on December 16, 2026. Schools can now switch to a version of Google Search without AI features, reversing Google's earlier claim that AI and Search were too deeply integrated to separate. The settlement sets a precedent that regulators can force AI features to be separable from core products, with direct consequences for how AI is deployed in K-12 classrooms and for corporate accountability in the AI era. It also affects millions of student accounts and could influence how other tech companies design opt-out mechanisms for AI features. Google had previously argued that AI and Search were too deeply integrated to disable AI features without losing Search access, and earlier reports indicated Google planned to turn off Search, Gemini, and Classroom AI for K-12 students by default in 2027, requiring schools to opt in. The settlement requires Google to let schools switch to a non-AI search version, though the exact implementation timeline and scope of the opt-out remain to be clarified.
 
-hackernews · zdw · Dec 16, 00:26 · [Discussion](https://news.ycombinator.com/item?id=50912948)
+hackernews · malshe · Dec 16, 15:54 · [Discussion](https://news.ycombinator.com/item?id=50921426)
 
-**Background**: Rtings is a well-known independent review site that quantitatively tests TVs and monitors using standardized patterns and measurements, and its ratings heavily influence consumer purchasing decisions. Benchmark gaming—where a device detects a testing environment and boosts performance only during the test—has precedent in cases like the Volkswagen emissions scandal and in gaming phones that optimize for benchmark apps. Firmware is the low-level software embedded in a TV that controls its hardware behavior, so references to a specific reviewer's test patterns inside it suggest deliberate targeting rather than coincidence.
+**Background**: Google Search has increasingly embedded AI-generated answers and an AI Mode, which raised concerns among parents and educators about students relying on AI-generated content instead of doing their own research. The FTC investigated whether Google's bundling of AI features with Search violated consumer protection rules, particularly for school-managed accounts used by minors. The settlement follows months of reporting that Google was pressuring K-12 schools to accept AI tools or lose access to Google Search entirely.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.techspot.com/news/114973-smart-tvs-caught-recognizing-review-site-benchmarks-adjusting.html">Smart TVs caught recognizing review site benchmarks and ...</a></li>
-<li><a href="https://www.gadgetreview.com/smart-tvs-caught-detecting-review-site-benchmarks-and-secretly-adjusting-performance">Smart TVs Caught Detecting Review Site Benchmarks and ...</a></li>
-<li><a href="https://www.archyde.com/lg-samsung-firmware-detects-rtings-tests-real-world-gains-vanish/">LG, Samsung Firmware Detects Rtings Tests, Real ... - Archyde</a></li>
+<li><a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/">Google will let schools switch off AI in Search after $1B FTC ...</a></li>
+<li><a href="https://apnews.com/article/ai-schools-classroom-students-google-7ba4219e505db1c11d672f6eefe7155a">Google will require schools opt into AI tools to keep search ...</a></li>
+<li><a href="https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970">Google to let schools turn off AI search results in $1B FTC ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters largely viewed the finding as clear-cut fraud, with some comparing it to the Volkswagen Dieselgate scandal and questioning how many other metrics have been secretly gamed over the years. Others noted that once a reviewer becomes influential, manufacturers are incentivized to adapt, and some pointed out that the original title was misleading compared to the actual video content.
+**Discussion**: Commenters debated Google's strategic motives, with one arguing that Google is fighting to keep AI in Search because students will otherwise turn to ChatGPT or Claude and see Google as obsolete. Others questioned whether executives face consequences for such large fines, confirmed that their child's school account had Gemini disabled that morning, and one called for banning Chromebooks from American schools.
 
-**Tags**: `#benchmark-gaming`, `#consumer-electronics`, `#ethics`, `#testing`, `#fraud`
+**Tags**: `#AI regulation`, `#Google`, `#FTC settlement`, `#education technology`, `#privacy`
 
 ---
 
 <a id="item-2"></a>
-## [Researcher Publishes iOS Zero-Day After Apple Silence](https://github.com/lostfnm/hotd0g) ⭐️ 8.0/10
+## [Rtings Finds TV Firmware Detecting Its Test Patterns](https://www.youtube.com/watch?v=1Lka-hNXP74) ⭐️ 8.0/10
 
-Security researcher lostfnm publicly released a GitHub repository containing an iOS zero-day exploit named hotd0g, which allows apps on iPhones and iPads to bypass sandbox restrictions and access private system services. The disclosure came after Apple reportedly failed to respond to the researcher's report. The release reignites debate over responsible disclosure and whether large vendors like Apple are meeting their obligations under bug bounty programs. It also highlights the risk that unpatched iOS vulnerabilities could be exploited by malicious actors if Apple does not address them promptly. The exploit, identified as hotd0g, enables applications to communicate with private system services, though Apple's App Store review process typically blocks such apps from being distributed. The researcher stated they did not send follow-up reminders and believe Apple has had ample time and resources to handle bug bounty reports.
+Rtings discovered that TV firmware contained code referencing its name and detecting its test patterns to alter performance specifically during testing. LG later issued firmware version 43.22.38 on December 1st, which removed the Rtings references from the judder function, though SDR brightness and white balance functions still reference Rtings. This finding raises serious questions about benchmark integrity and consumer trust, as manufacturers appear to have gamed third-party review scores rather than improving real-world performance. It could prompt stricter scrutiny of testing methodologies and disclosure practices across the consumer electronics industry. Rtings decompiled firmware from multiple major brands and found references to its tests in Samsung, TCL, and Hisense sets as well as LG, with the LG G6 OLED apparently recognizing when it was being reviewed. LG's update fixed judder for real-world content, but Rtings plans to retest affected TVs and update its reviews accordingly.
 
-hackernews · edent · Dec 15, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50906571)
+hackernews · zdw · Dec 16, 00:26 · [Discussion](https://news.ycombinator.com/item?id=50912948)
 
-**Background**: A zero-day is a software vulnerability unknown to the vendor, giving attackers or researchers a window before a patch exists. Responsible disclosure is the practice of privately notifying a vendor and allowing time to fix the issue before publicizing details. Bug bounty programs offer recognition and compensation to researchers who report vulnerabilities, but the effectiveness of such programs depends on timely vendor response and clear accountability.
+**Background**: Rtings is a well-known independent review site that quantitatively benchmarks TVs and monitors on metrics such as brightness, color accuracy, motion handling, and judder. Benchmark gaming—designing hardware or software to detect and optimize for specific test patterns—has precedent in the smartphone industry, where chipmakers were caught inflating benchmark scores. Firmware is the low-level software embedded in a TV that controls picture processing and other hardware functions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Bug_bounty_program">Bug bounty program - Wikipedia</a></li>
+<li><a href="https://www.techpowerup.com/355861/rtings-suspects-some-tv-makers-are-tricking-its-tests">RTINGS Suspects Some TV Makers Are Tricking Its... | TechPowerUp</a></li>
+<li><a href="https://www.tomshardware.com/news/oled-burn-in-testing-10-months">Ten-month burn-in testing reveals all OLED monitors and TVs suffer...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters largely sympathized with the researcher, arguing that Apple, as a $5 trillion company, has the resources to respond promptly and that the situation harms customers. One commenter suggested researchers could use cryptographic commitments, such as publishing a SHA-256 hash of the exploit details, to prove first discovery without premature disclosure, while another drew a historical parallel to a 1983 Unix keylogger disclosure that improved security.
+**Discussion**: Commenters debated whether this constitutes fraud, with some noting manufacturers never explicitly claimed benchmark results and questioning how many metrics have been secretly gamed across industries. Others argued the tests themselves may be flawed, while one commenter offered context that vendors often create dedicated R&D branches to address field-reported issues, so routines named after Rtings are not necessarily malicious.
 
-**Tags**: `#security`, `#iOS`, `#zero-day`, `#responsible-disclosure`, `#bug-bounty`
+**Tags**: `#benchmark-gaming`, `#consumer-electronics`, `#firmware`, `#hardware-testing`, `#ethics`
 
 ---
 
 <a id="item-3"></a>
-## [comma.ai Releases OpenPilot 1.0 Trained on 10M Minutes](https://blog.comma.ai/openpilot1.0/) ⭐️ 8.0/10
+## [AI Attack Tools Exploit Technical Debt, Creating Security Asymmetry](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) ⭐️ 8.0/10
 
-comma.ai has released OpenPilot 1.0, an open-source driver-assistance system trained end-to-end on 10 million minutes of human driving data. The release marks a major version milestone for the project and includes new features such as always-on sleep detection. OpenPilot 1.0 represents a significant milestone for open-source driver-assistance technology, offering an alternative to proprietary systems from major automakers. Its end-to-end training approach and large data scale could influence how the broader autonomous driving industry approaches model development. The system is trained end-to-end on 10 million minutes of human driving, and its vision-based driver monitoring system now includes sleep detection that remains active even when OpenPilot is not engaged. OpenPilot currently supports over 325 car models and logs road-facing camera, CAN, GPS, IMU, and other sensor data, though users can disable data collection.
+Krebs on Security published an analysis arguing that AI-powered attack tools are rapidly exploiting accumulated technical debt, creating an urgent security asymmetry that defenders are struggling to match. The piece highlights how automated AI attackers can iterate on vulnerabilities using feedback, while defensive responses remain largely manual. This matters because the gap between automated, AI-driven attacks and manual defenses could force organizations to rethink internet exposure, cloud reliance, and third-party trust. Security teams and CISOs will face growing pressure to quantify and remediate technical debt before it becomes an exploitable attack surface. The analysis emphasizes that AI attack tools can autonomously reason about the next vulnerability based on feedback from previous attempts, while defenders still rely on manual firefighting. Community members also noted that closed-source frontier security models limit automated defense research, and that attack volume is easier to quantify than technical debt.
 
-hackernews · aghuang · Dec 15, 19:14 · [Discussion](https://news.ycombinator.com/item?id=50909348)
+hackernews · notfried · Dec 16, 03:26 · [Discussion](https://news.ycombinator.com/item?id=50914441)
 
-**Background**: OpenPilot is an open-source driver-assistance system maintained by comma.ai that performs Adaptive Cruise Control (ACC) and Automated Lane Centering (ALC) for compatible vehicles. It is designed to upgrade the driver-assistance capabilities of supported cars, and a growing community maintains various forks with experimental features. End-to-end driving models learn directly from large-scale driving data to predict vehicle control, a paradigm popularized by NVIDIA and now widely researched.
+**Background**: Technical debt in cybersecurity refers to accumulated shortcuts, legacy systems, unpatched software, and misconfigurations that create latent vulnerabilities. AI-powered attack tools, such as agentic exploitation frameworks, can scan, reason about, and weaponize these weaknesses at machine speed. The security asymmetry concept describes how AI can benefit attackers more than defenders because offensive iteration is faster and less constrained than defensive change in production environments.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blog.comma.ai/openpilot1.0/">Introducing openpilot 1.0 - comma.ai blog</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Openpilot">openpilot - Wikipedia</a></li>
-<li><a href="https://github.com/commaai/openpilot">GitHub - commaai/ openpilot : openpilot is an operating system for...</a></li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/">Beyond patching: Protecting your business against AI -enabled attacks ...</a></li>
+<li><a href="https://cloudsecurityalliance.org/artifacts/core-collapse-the-mathematics-of-ai-security-asymmetry">The Mathematics of AI Security Asymmetry | CSA</a></li>
+<li><a href="https://bloo.io/blog/ai-asymmetry-defender-attacker">The AI Asymmetry Problem: Why Attackers Benefit More Than... | Bloo</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters shared mixed views: some long-time users praised OpenPilot as a major quality-of-life improvement for stop-and-go commuting, while others raised concerns about its safety record, citing at least two crashes and three fatalities. Several commenters also questioned whether 10 million minutes of training data is sufficient to cover edge cases, and one asked whether the system can function as a dashcam.
+**Discussion**: Commenters largely agreed with the asymmetry thesis, with one practitioner reporting real firefighting incidents caused by such tools. Several questioned whether reducing internet exposure and air-gapping sensitive systems is the only viable long-term strategy, while others asked why automated defense tools and AI-driven technical debt reduction are not emerging as quickly as attacks.
 
-**Tags**: `#openpilot`, `#autonomous-driving`, `#open-source`, `#comma.ai`, `#safety`
+**Tags**: `#security`, `#AI`, `#technical-debt`, `#cybersecurity`, `#vulnerability-management`
 
 ---
 
 <a id="item-4"></a>
-## [Go Project Requires Contributors to Self-Review LLM-Assisted Code](https://go.dev/blog/llm-era) ⭐️ 8.0/10
+## [Google Releases Gemini Decision 2 for Fast Multimodal Decisions](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) ⭐️ 8.0/10
 
-The Go project announced a new policy expecting contributors to have self-reviewed and fully understood their contributions before asking maintainers to review their code or bug reports. This directly addresses the rise of low-quality, LLM-generated submissions. This policy sets a precedent for open-source governance in the AI era, balancing the use of LLMs with human accountability. It could influence how other foundational projects manage the influx of AI-generated contributions and maintain code quality. The policy does not ban LLM use but requires contributors to take responsibility for understanding their code, which may shift review processes toward verifying comprehension rather than just correctness. Enforcement remains challenging, as maintainers must assume good faith and may spend time reviewing before identifying low-quality submissions.
+Google announced Gemini Decision 2, a new decision-focused model that scores text, images, audio, video, and PDFs in a single prefill pass and returns calibrated probabilities for each option. It succeeds Gemini Decision 1 with faster speeds and higher accuracy across native multimodal and long-context tasks, and it generates zero output tokens. Decision models represent a new category that answers structured questions in one call rather than generating free text, which could cut latency and output-token costs for classification, routing, ranking, and extraction workloads. Google's entry into this space, backed by strong community engagement, signals growing competition around specialized, cost-efficient inference APIs. The model is designed for closed-set decisions and returns calibrated probabilities without text generation, so there are no output-token fees. Community testers reported about 93% accuracy on a coin type and year extraction task, though one noted it cost roughly twice as much as a comparable Gemini model.
 
-hackernews · technics256 · Dec 15, 14:53 · [Discussion](https://news.ycombinator.com/item?id=50905666)
+hackernews · ravenical · Dec 15, 22:07 · [Discussion](https://news.ycombinator.com/item?id=50911482)
 
-**Background**: Large language models (LLMs) like ChatGPT and GitHub Copilot are increasingly used to generate code, leading to a surge in AI-assisted contributions to open-source projects. The Go programming language, developed at Google, is a popular open-source project with a large contributor base. Maintainers have faced growing numbers of low-quality pull requests and bug reports that appear to be generated by LLMs without human understanding, prompting this policy.
+**Background**: Decision models are a new category of AI models that answer a typed question in a single call with a probability for each option, rather than producing a generated text response. The Artificial Analysis Decision Index benchmarks these models across document decisions and extraction, tool calling, knowledge, reasoning, and invariance. Gemini Decision 2 is Google's second-generation model for its Decisions API, succeeding Gemini Decision 1.
 
-**Discussion**: Commenters largely praised the Go team's balanced approach, seeing it as a reasonable middle ground between banning AI and allowing unchecked LLM output. Some noted enforcement difficulties, such as the time cost of reviewing before detecting low-quality submissions, while others observed a split between foundational open-source projects that are AI-skeptical and user-facing applications that embrace AI code generation.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Gemini Decision 2 : A frontier decision model</a></li>
+<li><a href="https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index">Artificial Analysis Decision Index v2.1</a></li>
+<li><a href="https://openrouter.ai/google/gemini-decision-2">Gemini Decision 2 - API Pricing & Benchmarks | OpenRouter</a></li>
 
-**Tags**: `#Go`, `#open-source`, `#LLM`, `#software-engineering`, `#community-policy`
+</ul>
+</details>
+
+**Discussion**: Hacker News commenters were largely positive, praising better tail latency and quality, with one saying Google is "killing it lately." Others shared real-world tests, including Latin grammar case analysis, pixel-art evolution, and coin identification, while one raised concerns that some competing models may be overfit to benchmarks and underperform on out-of-distribution tasks.
+
+**Tags**: `#AI/ML`, `#Google Gemini`, `#LLM evaluation`, `#multimodal AI`, `#model release`
 
 ---
 
 <a id="item-5"></a>
-## [AMDA: Pure-Rust CUDA Layer Runs on AMD GPUs Without ROCm](https://github.com/cleett/amda) ⭐️ 8.0/10
+## [Unreviewed Preprint Claims L(1/2) Attack on Elliptic Curve Discrete Logs](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) ⭐️ 8.0/10
 
-A developer released AMDA, a clean-room, std-only Rust CUDA compatibility layer that runs unmodified CUDA binaries on AMD GPUs by talking directly to Linux /dev/kfd and 64-byte HSA AQL user-mode queues, bypassing the ROCm/HIP stack entirely. The project is about 10 MB, uses zero external crates and no nvcc, and includes its own compiler, graph planner, and drop-in CUDA, cuBLAS, cuBLASLt, NCCL, and NVML shims. If AMDA proves reliable, it could dramatically lower the barrier to running CUDA workloads on AMD hardware without installing the multi-gigabyte ROCm stack, potentially improving GPU portability and giving AMD users a lightweight alternative to existing translation layers like ZLUDA. It also raises questions about why a third-party project can build a thinner, faster path than AMD's own native toolchain. AMDA targets Linux only, communicating directly with the kernel's /dev/kfd interface and HSA AQL queues, and the author notes it is a clean-room implementation with no /opt/rocm userspace libraries. The project remains early-stage and unproven at scale, and it must handle the architectural mismatch between CUDA's Thread/Block/Grid/Warp model and AMD's wavefront execution model.
+An unreviewed preprint by Kaiyi Zhang, posted on GitHub, claims an algorithm that solves the elliptic curve discrete logarithm problem in L[1/2] subexponential time. The paper has not been peer-reviewed, but it was shared by Yu Yu, a former IACR editorial board member, which has lent it some attention. If verified, a subexponential-time algorithm for the elliptic curve discrete logarithm problem would undermine the hardness assumption behind elliptic-curve cryptography, which secures key agreement and digital signatures across much of the internet. Even a theoretical result of this kind could accelerate the push toward post-quantum cryptography and force a reassessment of ECC deployments. The preprint itself states that neither time bound predicts a practical crossover, suggesting it may be a 'galactic algorithm' that is asymptotically superior but unusable at real-world key sizes. The work is unreviewed and has not been independently verified, so its correctness remains an open question.
 
-hackernews · cleett · Dec 15, 15:21 · [Discussion](https://news.ycombinator.com/item?id=50906026)
+hackernews · vedanshbhartia · Dec 16, 03:48 · [Discussion](https://news.ycombinator.com/item?id=50914594)
 
-**Background**: CUDA is NVIDIA's proprietary GPU computing platform, and running CUDA binaries on AMD GPUs normally requires a translation layer such as ZLUDA or porting source code to HIP and ROCm. ROCm is AMD's open-source compute stack, but it is heavyweight, with the HIP-to-CLR-to-ROCr-to-Thunk userspace chain often spanning 10–25 GB. On Linux, the kernel's /dev/kfd interface and HSA AQL queues provide a lower-level path for dispatching work to AMD GPUs, which AMDA exploits directly.
+**Background**: Elliptic-curve cryptography (ECC) is a public-key approach based on the algebraic structure of elliptic curves over finite fields, offering smaller keys for equivalent security compared with RSA and other modular-exponentiation systems. Its central hardness assumption is the elliptic curve discrete logarithm problem (ECDLP): given a public base point and its scalar multiple, recovering the scalar is believed to be computationally infeasible. L[1/2] refers to L-notation, a way of expressing subexponential running time as a function of the input size, commonly used to describe the complexity of factoring and discrete-log algorithms.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/ROCm/ROCm-ComputeABI-Doc/blob/master/AMDGPU-ABI.md">ROCm-ComputeABI-Doc/ AMDGPU -ABI.md at master...</a></li>
-<li><a href="https://www.cloudspress.com/how-amds-hsa-queuing-technology-simplifies-gpu-acceleration/">AMD HSA Queues Explained: AQL , ROCr, HIP, and GPU Dispatch</a></li>
-<li><a href="https://releases.llvm.org/11.0.0/docs/AMDGPUUsage.html">User Guide for AMDGPU Backend — LLVM 11 documentation</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elliptic_curve_discrete_logarithm_problem">Elliptic curve discrete logarithm problem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic - curve cryptography - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters were enthusiastic, calling the project "seriously cool" and "a big deal," and one asked how AMDA reconciles CUDA's Thread/Block/Grid/Warp model with AMD wavefronts. Another suggested that if AMDA proves stable, AMD should hire a team to write its drivers, questioning why a third-party compatibility layer could outperform AMD's native toolchain.
+**Discussion**: Commenters were cautiously skeptical, noting the paper is unreviewed and may describe a galactic algorithm with no practical crossover, while one pointed out that sharing by a former IACR editorial board member lends some credence. Others expressed broader unease about the pace of AI-driven cryptographic claims and the shift toward more complex mathematical primitives.
 
-**Tags**: `#GPU`, `#CUDA`, `#AMD`, `#Rust`, `#ROCm`, `#systems-programming`
+**Tags**: `#cryptography`, `#elliptic-curves`, `#discrete-logarithms`, `#algorithms`, `#research`
 
 ---
 
 <a id="item-6"></a>
-## [Google Releases Gemini Decision 2, a Frontier Decision-Focused Model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) ⭐️ 7.0/10
+## [Researcher releases iOS zero-day after Apple silence](https://github.com/lostfnm/hotd0g) ⭐️ 8.0/10
 
-Google announced Gemini Decision 2, a new decision-focused model that tops the Artificial Analysis Decision Index with a 13-point gain over its predecessor. It supports native text, image, audio, video, and PDF inputs, runs faster than Gemini Decision 1, and keeps the same price of $0.10 per 1M input tokens. Decision models are increasingly pitched as the engine for automation pipelines such as robotics, computer-use agents, and drive-thru bots, where a closed set of actions must be chosen quickly and cheaply. Google's entry raises the competitive bar against rivals like Jev and could shift cost-performance trade-offs for teams building high-volume decision workflows. The model is positioned as frontier on the Artificial Analysis Decision Index, which evaluates document decisions and extraction, tool calling, knowledge, reasoning, and invariance. Community testing suggests strong image-extraction accuracy (about 93% on coin year and type), though some users note it can cost roughly twice as much as cheaper alternatives like Jev in practice.
+Security researcher lostfnm publicly released a GitHub repository containing a zero-day exploit dubbed "hotd0g" that allows iOS apps to bypass sandbox restrictions and read or write data belonging to other apps, after Apple reportedly failed to respond to the report. The disclosure highlights growing frustration with Apple's bug bounty and vulnerability response process, and raises concerns that any app on an iPhone could potentially access data from other apps or default apps like Photos and Files without special permissions. According to community analysis, the exploit requires no permissions or entitlements, and neither Lockdown Mode nor disabling Siri or the Shortcuts app mitigates it; it is also unclear whether a malicious app using this technique would be caught by App Store review checks.
 
-hackernews · ravenical · Dec 15, 22:07 · [Discussion](https://news.ycombinator.com/item?id=50911482)
+hackernews · edent · Dec 15, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50906571)
 
-**Background**: Decision models are a specialized class of language models tuned to pick from a defined set of actions or outputs rather than generate open-ended text, making them faster and cheaper for structured automation tasks. The Artificial Analysis Decision Index is an independent benchmark that scores such models on document decisions and extraction, tool calling, knowledge, reasoning, and invariance. Google's Gemini Decisions API, announced in November 2026, provides fast, calibrated multimodal decisions for Google apps and can evaluate 1,000 questions in one pass.
+**Background**: A zero-day is a vulnerability unknown to the vendor, giving attackers or researchers an advantage until a patch is issued. Responsible disclosure norms generally ask researchers to privately notify vendors and allow time for a fix before going public, while bug bounty programs offer recognition or compensation for reported flaws. When vendors are slow to respond, researchers sometimes escalate to public disclosure to pressure for action.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Gemini Decision 2: A frontier decision model - The Keyword</a></li>
-<li><a href="https://artificialanalysis.ai/methodology/decision-index">Decision Index Benchmarking | Artificial Analysis</a></li>
-<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/">Gemini Decisions API: Fast multimodal decisions - The Keyword</a></li>
+<li><a href="https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/">iOS zero-day lets apps escape sandbox and access private data</a></li>
+<li><a href="https://cybernews.com/security/apple-zero-day-vulnerability-ios-apps/">iOS zero-day vulnerability hotd0g lets apps bypass Apple ...</a></li>
+<li><a href="https://www.bugcrowd.com/blog/vulnerability-disclosure-policy-what-is-it-why-is-it-important/">Vulnerability Disclosure Policy : What is It & Why is it... | @Bugcrowd</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Hacker News commenters were broadly positive but pragmatic: one reported ~93% accuracy on coin image extraction, far better than comparable-cost models, while others questioned whether the roughly 2x price premium over Jev is justified for one-off decision pipelines. Several argued decision models are underhyped for automation and robotics, and one asked which decision model can be self-hosted on a consumer RTX GPU.
+**Discussion**: Commenters largely sided with the researcher: a disclosure recipient urged vendors to take reports seriously and communicate, while lostfnm defended not sending follow-ups, arguing Apple has ample resources for its bug bounty program. Others drew historical parallels to the 1983 Berkeley Unix keylogger disclosure and criticized Apple's silence given its scale.
 
-**Tags**: `#AI/ML`, `#LLM`, `#Google Gemini`, `#model release`, `#benchmarking`
+**Tags**: `#security`, `#iOS`, `#zero-day`, `#vulnerability-disclosure`, `#Apple`
 
 ---
 
 <a id="item-7"></a>
-## [Open letter urges Congress to protect open-weight AI](https://openintelligence.foundation/protect-open-models/) ⭐️ 7.0/10
+## [Google Launches Gemini Titanium for Frontier Cyber Defense](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) ⭐️ 7.0/10
 
-The Open Intelligence Foundation published an open letter calling on the U.S. Congress to protect open source and open-weight AI models from restrictive regulation. The letter, which gathered a large number of prominent signatures, was posted to Hacker News and drew 385 points and 178 comments. The letter inserts the open-weight AI community directly into the U.S. policy debate over AI safety regulation, where proposals to restrict model releases could reshape who is allowed to build and distribute powerful models. It also highlights the tension between frontier labs' commercial interests and the broader ecosystem of developers who rely on downloadable models. The letter is hosted at openintelligence.foundation/protect-open-models, and the Hacker News submission links to an archived copy on the Wayback Machine. Commenters noted that the letter reads as somewhat promotional and that its signatories include many well-known names, while the underlying debate over whether open-weight models lag the frontier by roughly six months and what that implies for cyber risk remains unresolved.
+Google announced Gemini Titanium, a frontier AI model built for cybersecurity tasks including vulnerability discovery, patching, and red teaming, alongside a companion effort called Fairwind Beacon. Google says the model is being used internally and with selected security researchers rather than being broadly released. The release signals that major AI labs are now shipping purpose-built models for defensive security, a domain where model capability can shift the balance between attackers and defenders. It also adds momentum to a broader industry trend of gating powerful cyber-capable models behind vetting processes, which could widen the gap between large enterprises and smaller teams. Google frames the model around end-to-end frontier defense, covering vulnerability discovery, patching, and red teaming, but the announcement offers little concrete technical detail such as benchmarks or model size. Access appears restricted to Google itself and vetted security researchers, and the post does not specify how organizations can apply.
 
-hackernews · blueSky1989 · Dec 16, 00:36 · [Discussion](https://news.ycombinator.com/item?id=50913048)
+hackernews · acossta · Dec 16, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50921547)
 
-**Background**: Open-weight models are AI models whose trained weights and biases are publicly released so anyone can download and run them locally, which is distinct from fully open source models that also release training data and code. The Open Intelligence Foundation describes itself as a community-first organization formed to protect and advance open-source AI, open models, and open science. The debate over whether to restrict such releases has intensified as policymakers weigh AI safety concerns against arguments that openness supports competition and innovation.
+**Background**: Frontier AI models are the most capable systems labs produce, and cybersecurity is one of the domains where their dual-use nature is most acute: the same model that finds a vulnerability can help exploit it. As a result, labs increasingly release cyber-focused models under gated access with application and vetting requirements. Governments are also moving in this direction, with the Five Eyes nations formalizing screening of frontier AI and the EU drafting plans to evaluate frontier models before market entry.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://tinaperlmutter.com/transforming-knowledge-sharing-through-the-open-intelligence-foundation/">Transforming Knowledge Sharing Through the Open Intelligence ...</a></li>
-<li><a href="https://techcrunch.com/2026/08/12/as-ai-safety-concerns-mount-three-pioneers-make-the-case-for-staying-open/">As AI safety concerns mount, three pioneers make the case for ...</a></li>
-<li><a href="https://www.synapnews.com/articles/ai-safety-regulation-vs-open-source">AI Safety: Big Tech Regulation vs. Open Source | SynapNews</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Introducing Gemini Titanium for frontier cyber defense</a></li>
+<li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-five-eyes-frontier-model-scrutiny-20260911/">Five Eyes Nations Formalize Screening of Frontier AI – Lab Space</a></li>
+<li><a href="https://breached.company/eu-action-plan-cybersecurity-ai-frontier-testing-2026/">Brussels Moves to Vet Frontier AI Before It... | Breached.Company</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters were mixed: some dismissed the letter as an "AI-slop" effort by Eric Raymond that may attract financial contributions, while others argued that open models are valuable but that only a handful of companies—such as Nvidia, Thinking Machines, Baseten, and Modal—have incentives aligned with open weights, with Meta, AWS, and Microsoft lagging. A recurring concern was that frontier-level open-weight models released with no safeguards could pose serious cyber and cryptographic risks, and one commenter suggested the current system already works similarly to copyright by eventually distilling models into the public domain.
+**Discussion**: Commenters pushed back on the gated-access model, arguing that restricting cyber-capable AI to vetted "trusted customers" leaves ordinary developers and small startups unable to keep up. Several also questioned the policy framing, noting it is odd to treat reverse engineering as more dangerous than penetration testing when decoding malicious scripts quickly is a core defensive need.
 
-**Tags**: `#open-source-ai`, `#ai-policy`, `#open-weight-models`, `#regulation`, `#hacker-news`
+**Tags**: `#AI`, `#cybersecurity`, `#Google Gemini`, `#model release`, `#access control`
 
 ---
 
 <a id="item-8"></a>
-## [Anthropic and OpenAI Go SDKs add 75 MB to binary size](https://jo3-l.dev/posts/chonky-sdk/) ⭐️ 7.0/10
+## [Allstate Discloses Near-Continuous AI-Driven Cyberattacks](https://www.allstate.com/serviceupdate) ⭐️ 7.0/10
 
-A developer's blog post detailed how including the Anthropic and OpenAI Go SDKs inflated a Go binary by 75 MB, primarily due to reflection and init-time union registration. In response, an OpenAI engineer shipped a commit that immediately cut 20% off the OpenAI Go SDK's binary size and noted further reductions are being explored. Binary bloat directly affects deployment efficiency, download sizes, and infrastructure costs for Go applications, and this case shows how widely-used SDKs can impose hidden overhead on the entire ecosystem. The rapid response from OpenAI demonstrates that community scrutiny can drive concrete improvements in official tooling. The analysis found that removing the html/template dependency alone cut the Anthropic SDK's footprint from 25 MB to 8 MB and the OpenAI SDK's from 51 MB to 25 MB, with the overall binary dropping from over 120 MB to 80 MB after cleanup. Other factors disabling method pruning included gRPC's x/net dependencies and init-time union registration.
+Allstate publicly disclosed in a regulatory filing that suspicious network activity detected last month stemmed from AI-driven cyberattacks, forcing the insurer to take several applications offline and restrict access to certain systems. The disclosure temporarily disrupted customer service, insurance agent support, and other operations, and Allstate's shares fell about 2% in after-hours trading. This is an unusually direct and transparent disclosure by a major insurer attributing a service disruption to AI-enabled attacks, a level of candor that most companies avoid by citing vague 'system upgrades.' It signals that AI-automated attack tools are now a mainstream corporate risk affecting critical customer-facing infrastructure across the insurance and financial sectors. Allstate said it reversed late fees and reinstated expired policies so customers would not be financially harmed or left unprotected, and pledged to remediate any further losses. The company did not publicly explain how it attributed the activity to AI, a point community members immediately questioned.
 
-hackernews · jo3_l · Dec 15, 16:19 · [Discussion](https://news.ycombinator.com/item?id=50906767)
+hackernews · deroe · Dec 16, 16:22 · [Discussion](https://news.ycombinator.com/item?id=50921788)
 
-**Background**: Go's linker performs dead code elimination to strip unreachable functions, but reflection and init-time registration can prevent the compiler from proving code is unused, keeping large dependency trees in the final binary. SDKs for LLM APIs often pull in heavy dependencies like html/template and gRPC, which can balloon binary sizes for applications that only need a small subset of functionality.
+**Background**: AI-powered cyberattacks use AI or machine learning algorithms to automate, accelerate, or enhance various phases of an attack, making them more sophisticated, narrowly targeted, and harder to detect than traditional tactics. Allstate is a major U.S. insurer, and its disclosure comes amid growing concern about advanced AI tools being used against large companies and government agencies. Regulatory filings of this kind are closely watched by investors because they can signal material operational and financial risk.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://medium.com/@AlexanderObregon/dead-code-elimination-in-go-builds-119555fad1fd">Dead Code Elimination in Go Builds - Medium</a></li>
-<li><a href="https://medium.com/@AlexanderObregon/go-binary-size-reduction-e5952ea40ec1">Go Binary Size Reduction - Medium</a></li>
-<li><a href="https://github.com/anthropics/anthropic-sdk-go">GitHub - anthropics/ anthropic - sdk - go : Access to...</a></li>
+<li><a href="https://www.forbes.com/sites/siladityaray/2026/12/16/allstate-reports-suspected-ai-driven-cyberattacks-were-behind-major-service-disruptions/">Allstate Discloses Suspected AI-Driven Cyberattacks Behind ...</a></li>
+<li><a href="https://www.barrons.com/articles/allstate-ai-cyberattack-corporate-risk-93628fcf">Allstate Discloses AI-Driven Cyberattacks. Corporate America ...</a></li>
+<li><a href="https://www.crowdstrike.com/en-us/cybersecurity-101/cyberattacks/ai-powered-cyberattacks/">Most Common AI-Powered Cyberattacks | CrowdStrike</a></li>
 
 </ul>
 </details>
 
-**Discussion**: An OpenAI API engineer confirmed the issue and shared a commit cutting 20% off the binary size, while another developer reported keeping a multi-SDK Go desktop app at around 30 MB by addressing four method-pruning blockers. Several commenters recommended skipping SDKs entirely and calling APIs directly, with one noting a custom harness for seven providers added only 0.2 MB.
+**Discussion**: Commenters largely praised Allstate for transparency, with one noting that all major companies are seeing the same thing and Allstate is simply being more honest than others. Others raised skepticism about how the company determined the attacks were AI-driven, and one cited a Polish cybersecurity expert's claim that attack scale has grown by two orders of magnitude in two months. A separate thread drew a parallel to airline regulations that require carriers to uphold obligations when travel is disrupted.
 
-**Tags**: `#Go`, `#SDK`, `#binary-size`, `#OpenAI`, `#Anthropic`, `#performance`
+**Tags**: `#cybersecurity`, `#AI`, `#incident-response`, `#corporate-transparency`, `#hackernews`
 
 ---
 
 <a id="item-9"></a>
-## [ZRuby: Aaron Patterson's Ruby Implementation in Zig](https://github.com/tenderlove/zruby) ⭐️ 7.0/10
+## [fast.ai Essay: AI Shifts Engineering Focus from Problem Solving to Problem Finding](https://www.fast.ai/posts/2026-12-09-problem-finding/) ⭐️ 7.0/10
 
-Aaron Patterson (tenderlove), a prominent Ruby core contributor, has launched ZRuby, a hobby Ruby implementation written in Zig that combines a C parser with a Rust garbage collector. The project is hosted on GitHub and was shared on Hacker News, where Patterson answered questions and linked to a roadmap on the Zig forum. The project is notable because it is led by a well-known Ruby core contributor and explores a polyglot architecture that mixes Zig, C, and Rust, which could inform future Ruby runtime experiments. However, it remains an early-stage hobby project rather than a production-ready breakthrough. The implementation uses a C parser and a Rust garbage collector, with community members noting the unusual mix of languages and asking about the experience of using MMTk for garbage collection in Zig. Patterson described it as a hobby project and said he will write more in depth over the holiday break.
+fast.ai published an essay arguing that AI's strength at solving well-defined problems undermines decades of research on problem-solving methodology and shifts the critical human skill toward identifying the right problems. The piece sparked a substantive Hacker News discussion (84 points, 35 comments) where practitioners shared concrete experiences of discovery-heavy workflows. This analysis matters because it reframes how software engineers and consultants should invest their effort: as AI handles more implementation and design, the bottleneck moves to requirements gathering, research, and validating which problems are worth solving. It affects anyone whose work depends on problem-solving methodology, from individual developers to consulting firms. The essay is a conceptual argument rather than a technical breakthrough, and commenters note that AI still needs human guidance to identify the correct problems rather than operating fully autonomously. One practitioner reported that discovery and research now take more effort than design and development, while another cautioned that the issue reflects how people use AI rather than AI's capabilities.
 
-hackernews · ksec · Dec 15, 15:31 · [Discussion](https://news.ycombinator.com/item?id=50906148)
+hackernews · eigenBasis · Dec 16, 16:23 · [Discussion](https://news.ycombinator.com/item?id=50921804)
 
-**Background**: Zig is a general-purpose systems programming language designed to compete with C while maintaining C ABI compatibility, emphasizing performance, simplicity, and compile-time metaprogramming. Ruby is a dynamically typed, interpreted language whose standard interpreter uses garbage collection and just-in-time compilation. Implementing Ruby in Zig is an unusual choice that leverages Zig's low-level control and C interoperability while delegating parsing and memory management to existing C and Rust components.
+**Background**: fast.ai is a well-known organization focused on making deep learning and AI accessible through courses and research, and its blog often publishes reflective essays on AI's practical impact. The essay builds on the long-standing distinction in engineering and design between problem solving (finding a solution to a defined problem) and problem finding (discovering which problem is worth solving). Large language models (LLMs) have become increasingly capable at coding and analytical tasks, prompting debate about which human skills remain most valuable.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Zig_(programming_language)">Zig (programming language)</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Ruby_(programming_language)">Ruby (programming language) - Wikipedia</a></li>
+**Discussion**: Commenters largely confirmed the shift toward discovery-heavy work, with one consultant saying research and requirements gathering have ballooned while design and development have shrunk. Others pushed back, arguing that AI still needs human guidance to identify the right problems and that the essay is more an indictment of how people use AI than of AI's capabilities.
 
-</ul>
-</details>
-
-**Discussion**: Commenters expressed interest in the polyglot architecture, with one asking about using MMTk for garbage collection in Zig and another sharing a pure-Rust mruby/edge VM and compiler for a WASM game engine. A suggested porting strategy involved supporting most Ruby features, offering faster alternatives for slow features, and using an AI agent to port codebases. The overall sentiment was positive and curious, with the author actively engaging.
-
-**Tags**: `#ruby`, `#zig`, `#programming-languages`, `#interpreters`, `#open-source`
+**Tags**: `#AI`, `#software-engineering`, `#problem-solving`, `#LLM`, `#productivity`
 
 ---
 
 <a id="item-10"></a>
-## [Fibmalloc: New Fastest General-Purpose Memory Allocator](https://github.com/rfgplk/fibmalloc) ⭐️ 7.0/10
+## [Paper Proposes Decoupling Unix Dynamic Linker from libc](https://arxiv.org/abs/2612.23815) ⭐️ 7.0/10
 
-A developer released Fibmalloc, a standalone, header-only C++23 memory allocator based on Fibonacci numbers, claiming it is the fastest general-purpose allocator for game engines, servers, and compute workers with predictable memory demand. The project is hosted on GitHub and has sparked discussion on Hacker News about its benchmark claims and trade-offs. Memory allocation is a foundational performance bottleneck in systems programming, and a new allocator claiming significant speedups could benefit latency-sensitive applications like game engines and high-throughput servers. However, the community's scrutiny highlights that benchmark methodology and fragmentation trade-offs are critical to evaluating such claims. Fibmalloc is implemented as a header-only C++23 library and targets workloads with predictable memory demand, but commenters note that its speed may come at the cost of increased fragmentation, and the TCMalloc comparison in its benchmarks has been questioned. The author has not yet provided detailed fragmentation metrics or comparisons against other allocators like rpmalloc and mimalloc.
+An arXiv paper (2612.23815) proposes decoupling the Unix dynamic linker from the C library, aiming to separate the loader's responsibilities from libc and improve binary portability and static linking. The proposal has sparked technical discussion on Hacker News about prior art, symbol lookup performance, and portable executables. If adopted, this decoupling could make it easier to produce portable executables that run across different Unix-like operating systems and distributions, potentially reducing reliance on containerization or packaging systems like Flatpak. It also touches on static linking and dlopen support, which are long-standing pain points for systems programmers. The paper's timeline only goes back to 1999, which critics note omits Windows NTDLL/Native API as directly analogous prior work on low coupling between loader and higher-level libraries. Discussion also raised that symbol lookup within a single shared library is already fast via gnu_hash, but resolving symbols across all loaded libraries requires a linear scan that could be optimized by encoding library indices.
 
-hackernews · rfgplk · Dec 15, 17:26 · [Discussion](https://news.ycombinator.com/item?id=50907779)
+hackernews · mfrw · Dec 16, 14:01 · [Discussion](https://news.ycombinator.com/item?id=50919789)
 
-**Background**: Memory allocators like TCMalloc, mimalloc, jemalloc, and rpmalloc manage heap memory for applications, and their performance directly affects latency and throughput. General-purpose allocators must balance allocation speed, memory overhead, and fragmentation, and benchmarks are often sensitive to workload patterns and methodology.
+**Background**: The Unix dynamic linker (ld.so on Linux) is responsible for loading shared libraries and resolving symbols at runtime, and it is traditionally tightly coupled with the C library (libc). Windows takes a different approach: NTDLL.DLL exports the Native API (Rtl and Ldr functions), and Win32 layers on top of it, separating low-level loader responsibilities from higher-level libraries. Symbol resolution in ELF binaries typically uses hash tables such as gnu_hash to speed up lookups within a library.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/rfgplk/fibmalloc">GitHub - rfgplk/fibmalloc: an ultra low-latency, Fibonacci ...</a></li>
-<li><a href="https://daily.dev/posts/fibmalloc-the-new-fastest-general-purpose-memory-allocator-as2gzlv5e">Fibmalloc, the new fastest general-purpose memory allocator</a></li>
-<li><a href="https://botonomous.ai/post/fibmalloc-the-new-fastest-general-purpose-memory-allocator-84b47a1f">Fibmalloc, the new fastest general-purpose memory allocator</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Dynamic_linker">Dynamic linker - Wikipedia</a></li>
+<li><a href="https://deepwiki.com/ROCm/GOTCHA/6.3-elf-and-symbol-operations">ELF and Symbol Operations | ROCm/GOTCHA | DeepWiki</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters debated the validity of the benchmarks, with one noting that TCMalloc was faster in 13 of 18 cases and asking for clarification on the claimed 50-90% speedup. Others raised concerns about fragmentation trade-offs, suggested comparing against rpmalloc and mimalloc, and shared positive interest in trying the allocator.
+**Discussion**: Commenters broadly found the problem interesting but raised a notable critique that the paper fails to acknowledge NTDLL/Native API as prior art, since Win32 layering over Rtl/Ldr functions is directly analogous. Others suggested practical optimizations like encoding library indices to avoid linear scans during symbol lookup, and noted related work on supporting dlopen from statically built binaries (e.g., ClickHouse for CUDA). Some questioned how much load time is spent on address fixups in large modern applications.
 
-**Tags**: `#memory-allocator`, `#performance`, `#systems-programming`, `#benchmarking`, `#c-cpp`
+**Tags**: `#dynamic-linker`, `#systems-programming`, `#unix`, `#binary-compatibility`, `#libc`
 
 ---
 
 <a id="item-11"></a>
-## [Google DeepMind's Lyria 4 shifts AI music toward co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) ⭐️ 7.0/10
+## [Real-time volumetric clouds rendered in the browser with WebGL 2](https://cloud-lab-lovis.vercel.app/) ⭐️ 7.0/10
 
-Google DeepMind announced Lyria 4, its latest music generation model, which adds improved vocals, deeper musical understanding, and targeted editing capabilities. The release is paired with Google Flow Music, a collaborative studio environment where artists can bring in their own recordings, guide song structure conversationally, edit stems and sections, and export into a DAW workflow. The shift from full automation to co-production tools could change how musicians and producers use generative AI in their creative process, positioning AI as an assistant rather than a replacement. This matters for the broader generative AI ecosystem, as it tests whether collaborative AI tools can gain acceptance among professional artists and address concerns about AI displacing human creativity. Lyria 4 can generate full-length songs from 45 seconds to 5 minutes in 48 kHz stereo MP3 from text prompts and optional instrumental audio references, with vocals and lyrics or full instrumental arrangements, and is available through the Gemini API. Google Flow Music is available today as a collaborative studio environment supporting stem editing and DAW export.
+A developer released Cloud Lab, a browser-based demo that renders volumetric clouds in real time using WebGL 2 shaders, and the project drew 379 points and 74 comments on Hacker News. The source code is publicly available on GitHub under the account lovisdotio. It shows that convincing volumetric cloud rendering, historically limited to offline film production or high-end game engines, can now run in a standard web browser without plugins. This lowers the barrier for web-based games, simulations, and interactive visualizations that need atmospheric effects. The demo relies on WebGL 2 fragment shaders and ray marching through a noise-based density field, a common approach for real-time volumetric clouds. Commenters asked whether the clouds are fully dynamic or hand-picked, and whether the implementation uses the classic Perlin-Worley noise setup, but no technical breakdown has been published yet.
 
-hackernews · aanet · Dec 15, 18:36 · [Discussion](https://news.ycombinator.com/item?id=50908817)
+hackernews · Ericuka · Dec 16, 10:14 · [Discussion](https://news.ycombinator.com/item?id=50917360)
 
-**Background**: Lyria is Google DeepMind's family of music generation models that can create clips and tracks or deliver a continuous stream of music. AI music generation tools like Suno and Mureka have gained popularity for creating songs from text prompts, but they have also raised concerns about artistic ownership and the potential replacement of human musicians. Lyria 4 represents a strategic pivot toward positioning AI as a collaborative production tool rather than a fully automated music generator.
+**Background**: Volumetric rendering displays a 2D projection of a 3D scalar field, and for clouds this usually means sampling a procedurally generated density field along camera rays. WebGL 2 brought features such as more capable shaders and GPU compute-like workflows to the browser, making real-time ray marching feasible on consumer hardware. Performance techniques like half-resolution rendering, temporal accumulation, and importance sampling are commonly used to keep volumetric passes fast.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Lyria 4: AI music generation and co - production</a></li>
-<li><a href="https://deepmind.google/models/lyria/">Lyria 4 — Google DeepMind</a></li>
-<li><a href="https://openrouter.ai/google/lyria-4">Lyria 4 - API Pricing & Providers | OpenRouter</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Volume_rendering">Volume rendering - Wikipedia</a></li>
+<li><a href="https://www.daydreamsoft.com/blog/real-time-ray-marching-for-volumetric-worlds-and-next-gen-visual-effects">Real - time ray marching is reshaping volumetric rendering by...</a></li>
+<li><a href="https://game-developers.org/volumetric-lighting-explained">Volumetric Lighting Explained: The Complete Developer's guide</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Hacker News commenters debated whether AI music can be considered art, with several arguing that qualities like intentionality, technical mastery, and soulfulness come only from human creators. Some users acknowledged AI music's utility for overcoming writer's block and brainstorming, but expressed discomfort publishing AI-generated songs as their own work, while others questioned whether AI music exists primarily to replace artists.
+**Discussion**: Reaction was largely positive, with one commenter calling it very impressive and asking for a technical breakdown of the noise and simulation approach. A paraglider pilot offered domain-expert critique that the cloud physics are non-existent, missing thermals, dew-point condensation, downwind decay, and vortices, while another user flagged off-topic bot spam in the thread.
 
-**Tags**: `#AI music generation`, `#Google DeepMind`, `#generative AI`, `#creative tools`, `#co-production`
+**Tags**: `#WebGL`, `#graphics`, `#volumetric-rendering`, `#real-time`, `#shaders`
 
 ---
 
 <a id="item-12"></a>
-## [Fly.io launches Sprites 2 with forking, SSH, and networking](https://docs.fly.io/sprites/sprites-2/overview) ⭐️ 7.0/10
+## [Apple and Micron Partner on US-Made LPDDR5X Modem Memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) ⭐️ 6.0/10
 
-Fly.io has released Sprites 2, a major update to its persistent Linux VM platform for AI agents, adding environment forking, custom images, SSH/rsync support, sprite-to-sprite networking, wake-on-TCP, and cron-scheduled automations. The release targets teams running coding agents in pre-provisioned environments that need access to dependent services. Sprites 2 turns Fly.io's agent VMs into a more complete backend for agentic development workflows, letting teams fork checkpoints, push code over SSH, and connect sprites internally without extra plumbing. This could make Fly.io a stronger contender for teams building internal agent platforms, though it remains a product update rather than an industry-wide breakthrough. The new features include forking from a durable checkpoint into ephemeral disk, granular connection to a Fly org, and SSH support enabling git push, scp, and rsync to a sprite. Pricing drew scrutiny, with one commenter estimating a comparable EC2 instance at about $6 for 8 hours versus $115 on Fly.io's calculator for a similar sprite.
+Apple and Micron announced an expanded partnership to manufacture LPDDR5X memory for cellular modems in the United States, with production expected to begin in 2028 and continue beyond 2030. Micron will build the memory on its 1α (1-alpha) process technology, which the companies describe as the first US production of LPDDR5X and the most advanced low-power DRAM ever made domestically. The deal is a symbolic step toward rebuilding a domestic US semiconductor supply chain for memory, a segment where American manufacturing has been largely absent. However, because it covers only modem memory rather than the main system memory used across Apple's devices, its practical impact on supply-chain dependence is limited. Production is slated to start in 2028 and run past 2030, and the announcement specifies only cellular modem memory, not the LPDDR used for application processors. By 2028, Apple devices may already be moving toward newer memory generations such as LPDDR6, raising questions about how long the commitment remains relevant.
 
-hackernews · tosh · Dec 15, 16:32 · [Discussion](https://news.ycombinator.com/item?id=50906969)
+hackernews · frizlab · Dec 16, 14:29 · [Discussion](https://news.ycombinator.com/item?id=50920167)
 
-**Background**: Sprites are Fly.io's persistent, hardware-isolated Linux VMs designed for AI agents, dev environments, and untrusted code, billed by the second and free when idle. They provide full environment checkpointing and restore, and can connect securely to external services via Connectors. The platform is aimed at running coding agents on a real Linux box rather than a developer's laptop.
+**Background**: LPDDR (Low-Power Double Data Rate) is a type of SDRAM designed for lower power consumption, widely used in smartphones, tablets, and laptops where battery life matters; LPDDR5X is a newer, faster variant of the LPDDR5 standard. Cellular modems rely on baseband processors, which typically use their own dedicated RAM and firmware to handle radio communications. The US has been pushing to onshore semiconductor manufacturing through incentives, but memory production—dominated by Asian suppliers—remains a notable gap in the domestic ecosystem.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://fly.io/sprites/">Sprites by Fly.io | Linux computers for agents</a></li>
-<li><a href="https://docs.fly.io/sprites">Sprites Overview - Fly.io</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50906969">Sprites 2 | Hacker News</a></li>
+<li><a href="https://en.wikipedia.org/wiki/LPDDR">LPDDR - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Baseband_processor">Baseband processor - Wikipedia</a></li>
+<li><a href="https://www.investopedia.com/semiconductors-supply-chain-7367716">Understanding the Semiconductor Supply Chain and Its Importance</a></li>
 
 </ul>
 </details>
 
-**Discussion**: A design partner endorsed Sprites 2 as a drop-in backend for running coding agents in pre-provisioned environments, and a Fly.io maintainer answered questions about the architecture. Other commenters raised concerns about Fly.io's reliability history, the removal and return of its free tier, and pricing that seems high compared to EC2.
+**Discussion**: Commenters were largely skeptical, arguing that Apple is taking credit for Micron's investment and that calling a modem-only deal an "end-to-end silicon supply chain in America" is an absurd overstatement. Others welcomed the move toward localized supply chains as a national-security priority, though some questioned the 2028 timeline, noting Micron's current LPDDR5X status and the likelihood Apple will have moved to LPDDR6 by then.
 
-**Tags**: `#fly-io`, `#cloud-infrastructure`, `#coding-agents`, `#developer-tools`, `#serverless`
+**Tags**: `#semiconductors`, `#supply-chain`, `#apple`, `#micron`, `#manufacturing`
 
 ---
 
 <a id="item-13"></a>
-## [Health100 Privacy Policy Allows Ad Sales and AI Training on Health Data](https://www.health100.com/phr_privacy_policy) ⭐️ 6.0/10
+## [Opensky: Open-source attempt to replicate OpenAI Skydive](https://github.com/saadkamal/opensky) ⭐️ 6.0/10
 
-Health100's personal health records privacy policy permits selling targeted ads based on personal data with user consent and training AI models on anonymized data, prompting a 100-comment community discussion on privacy and app necessity. This highlights a growing tension in consumer health tech, where personal health records (PHR) apps may monetize sensitive data, raising concerns about consent clarity and re-identification risks for users who trust these apps with medical information. The policy states that if users do not agree, they should not use the PHR Services, and that no sales, sharing, or targeted advertising will occur without consent; however, commenters note that anonymized health data is difficult to truly de-identify, and the permission request's clarity and pushiness are unclear.
+A new open-source project called Opensky has appeared on GitHub, aiming to replicate OpenAI's Skydive real-time multimodal voice and vision capabilities. The repository drew rapid community attention, accumulating 356 commits in roughly two days from multiple contributors. It signals how quickly the open-source community can now assemble a plausible competitor to a proprietary real-time multimodal product, which matters for developers who want local, provider-independent voice and vision interfaces. Whether it can actually match Skydive's streaming performance remains an open question. Critics note that the pipeline processes transcription and subsequent steps sequentially rather than consuming continuous audio and video streams, and that the demo video is sped up (33 seconds shown versus 73 seconds reported in the docs) with AI voice dubbed in later. The project also lacks local inference, a key demand from accessibility-focused users.
 
-hackernews · sklargh · Dec 15, 20:48 · [Discussion](https://news.ycombinator.com/item?id=50910525)
+hackernews · alfanick · Dec 16, 15:19 · [Discussion](https://news.ycombinator.com/item?id=50920909)
 
-**Background**: Personal health records (PHR) are consumer-facing tools that let individuals store and manage their own health information, and they are generally not covered by HIPAA when offered directly to consumers. Monetizing PHR data raises privacy questions, and research shows that anonymized health data can still carry re-identification risks when used for AI training.
+**Background**: OpenAI's Skydive lets ChatGPT see and operate a Mac in real time, accepting typed or voice instructions while the user guides it as it works. Opensky is an independent open-source effort to reproduce that kind of real-time voice-and-vision computer interaction using publicly available models and tooling.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.hhs.gov/sites/default/files/ocr/privacy/hipaa/understanding/special/healthit/phrs.pdf">PERSONAL HEALTH RECORDS AND THE HIPAA PRIVACY RULE</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6450246/">Assessing and Minimizing Re-identification Risk in Research ...</a></li>
-<li><a href="https://www.medicaldaily.com/medical-ai-training-data-privacy-risk-patient-identification-study-2026-475996">Patients Can Be Identified from Medical AI Training Data with ...</a></li>
+<li><a href="https://openai.com/index/meet-skydive/">Meet Skydive - OpenAI</a></li>
+<li><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI's Skydive offers high-speed voice-controlled computer ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters focused on two points: they noted the policy allows ad sales based on personal data and AI training on anonymized data, which they argued is not truly possible to do thoroughly, and several questioned why anyone needs a pharmacy app at all, describing routine prescription pickup without one.
+**Discussion**: Commenters were impressed by the pace of development—356 non-trivial commits in two days from multiple people—and grateful for open-source alternatives, but several raised concerns about sped-up demos, sequential processing latency, and the absence of local inference. One accessibility-focused user said they would not rely on OpenAI or other providers and consider local inference essential.
 
-**Tags**: `#privacy`, `#health-tech`, `#data-security`, `#AI-training`, `#consumer-apps`
+**Tags**: `#open-source`, `#AI`, `#multimodal`, `#speech-recognition`, `#OpenAI-alternative`
 
 ---
 
 <a id="item-14"></a>
-## [Opinion: AI's Low Prices May Not Last as Dependency Grows](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) ⭐️ 6.0/10
+## [Ubiquiti Launches UniFi Remote Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote) ⭐️ 6.0/10
 
-An opinion piece on ThePricer.org argues that today's low AI prices are unsustainable as users become increasingly dependent on the technology, and it sparked a substantive Hacker News debate about future pricing, competition, and compute economics. The article scored 6.0/10, with reviewers noting the topic is timely but the writing is poorly structured and overly long. The debate touches on whether the heavily subsidized era of cheap LLM access will end, which affects every developer and business building on AI APIs. It also raises questions about vendor lock-in, pricing transparency, and how competition and commoditization might keep costs down. The piece's core recommendation is that AI companies should give customers a stated computational budget, a visible usage meter showing units deducted per task, and notice when purchased quantities change. Commenters noted that the Claude and ChatGPT apps already provide reasonably good usage meters, and that frontier model development is expensive while distilling and serving models is comparatively cheap.
+Ubiquiti announced UniFi Remote, a hardware KVM-over-IP device that lets administrators control machines remotely from a web interface, including at the BIOS level. The announcement drew 217 points and 86 comments on Hacker News, with discussion centering on pricing, vendor lock-in, and open-source alternatives. The product extends Ubiquiti's UniFi ecosystem into out-of-band remote management, a niche currently served by enterprise iDRAC/iLO and open-source projects like JetKVM and PiKVM. Its success depends on whether users value centralized UniFi integration enough to accept higher prices and deeper dependence on a single vendor. Hardware KVM-over-IP devices provide keyboard, video, and mouse control over a network even when the target machine is powered off or its OS is unresponsive, which is why they are used for BIOS-level troubleshooting. Community members noted that UniFi Remote's pricing is steep compared with open-source options such as JetKVM Mini and ESPKVM, and that it grants root-level access to machines through a Ubiquiti account.
 
-hackernews · syntheticheart · Dec 15, 21:57 · [Discussion](https://news.ycombinator.com/item?id=50911359)
+hackernews · reimertz · Dec 16, 12:02 · [Discussion](https://news.ycombinator.com/item?id=50918356)
 
-**Background**: Major LLM providers such as OpenAI, Google, and Anthropic have offered models for free or at relatively low prices for the past few years, enabled by hundreds of billions of dollars in venture capital and other investment. Historically, training accounted for most AI compute spending, but the balance is now shifting toward inference, where per-query costs are small but compound at scale. This has led to growing discussion about whether current pricing is sustainable and what happens when subsidies end.
+**Background**: KVM over IP (also called IP KVM or remote KVM) lets an administrator control a computer's keyboard, display, and mouse over a network, working even if the operating system is unresponsive or not yet installed. Ubiquiti's UniFi line is known for tightly integrated networking, Wi-Fi, and security hardware managed through a central UniFi Site Manager, and UniFi Remote brings that same centralized approach to remote machine management. Open-source alternatives such as JetKVM, PiKVM, and ESPKVM offer similar browser-based control at lower cost, though without UniFi's unified management.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://tkalmi.dev/blog/llm-pricing-hangover">LLM Pricing Hangover</a></li>
-<li><a href="https://www.mckinsey.com/industries/semiconductors/our-insights/frontiers-of-compute-the-technologies-to-reduce-ai-inference-costs">The technology shifts reducing AI inference costs | McKinsey</a></li>
-<li><a href="https://www.informationdifference.com/whos-paying-for-your-prompt/">Who’s Paying for your Prompt? LLM pricing & sustainability</a></li>
+<li><a href="https://www.intel.com/content/www/us/en/learn/what-is-kvm-over-ip.html">What Is KVM Over IP? – Intel</a></li>
+<li><a href="https://tinypilotkvm.com/pages/guide-to-kvm-over-ip">KVM over IP Guide: How IP KVM Works and How to Choose - TinyPilot</a></li>
+<li><a href="https://help.ui.com/hc/en-us/articles/115012240067-Enabling-UniFi-Remote-Management">Enabling UniFi Remote Management - Ubiquiti Help Center</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters were split: some argued that dollar-per-token will keep falling as intelligence-per-token rises and that competition and commoditization will keep AI cheap, while others countered that current prices are heavily subsidized and must rise. Several criticized the article's structure as hard to follow, and one questioned what OpenAI and Anthropic will do once programming capabilities plateau and distillation makes serving models dirt cheap.
+**Discussion**: Commenters were split: some praised the polish and UniFi integration, while others questioned the steep price and the risk of giving a Ubiquiti account root access to every machine. Several pointed to cheaper open-source options like JetKVM Mini and ESPKVM, and one commenter struggled to identify the target audience beyond Apple Mac Studio users without iDRAC/iLO.
 
-**Tags**: `#AI economics`, `#AI pricing`, `#LLM costs`, `#tech industry`, `#Hacker News discussion`
+**Tags**: `#hardware`, `#kvm`, `#ubiquiti`, `#remote-management`, `#open-source`
 
 ---
 
 <a id="item-15"></a>
-## [Dedalus Machines: Elastic VMs with Persistent Disks](https://news.ycombinator.com/item?id=50905886) ⭐️ 6.0/10
+## [Superheat's $799/month water heater runs AI on two RTX 4090s](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html) ⭐️ 6.0/10
 
-Dedalus Labs launched Dedalus Machines, a cloud compute platform that offers full Linux VMs with root access, Docker, and /dev/kvm that sleep when idle and wake in milliseconds with all files intact. CPU, RAM, and storage can be resized live without rebooting, and the platform disaggregates compute from storage to provide a persistent distributed filesystem. The project targets a real gap between AWS Lambda's ephemeral, constrained sandboxes and EC2's fixed-size instances that require complex scaling, appealing to developers running long-lived AI agents and stateful workloads. If the distributed filesystem and live-resizing claims hold up, it could offer a simpler alternative to the fragmented AWS compute stack (ECS, Fargate, EKS). Dedalus Machines are billed only for active compute, similar to serverless, but provide a real VM with its own kernel and support for nested virtualization (DMs inside a DM). The author cites pain points like Lambda's 15-minute execution limit and lack of persistent storage, and EC2's two-minute boot times and manual disk resizing as motivation.
+Superheat has unveiled a prototype I2C water heater that houses two Nvidia RTX 4090 GPUs and a 50-gallon tank, heating water up to 60 °C while running AI inference workloads. Subscribers pay $799 per month, and the company estimates that renting out the GPUs through its software platform could earn users up to $600 per month, bringing the effective cost down to $199. The product tests whether waste heat from AI compute can be productively reused for household heating, a concept that could reshape how distributed GPU capacity and residential energy are paired. It also highlights the growing tension between GPU-as-a-Service rental economics and the real cost of owning depreciating AI hardware. The heater is a prototype expected to be shown ahead of CES 2027, and Superheat's pricing, efficiency claims, and $600/month earnings estimate remain unverified. The $799 monthly fee is offset only if the GPUs are actually rented out, meaning the homeowner bears the utilization risk.
 
-hackernews · windsor · Dec 15, 15:10
+hackernews · speckx · Dec 16, 16:24 · [Discussion](https://news.ycombinator.com/item?id=50921838)
 
-**Background**: AWS Lambda is a serverless compute service that runs code on demand but imposes limits such as a 15-minute maximum execution time, no root access, and ephemeral /tmp storage. EC2 provides full virtual machines but with fixed instance sizes, slow boot times, and storage volumes (EBS) that are difficult to resize or shrink. Dedalus Machines aims to combine Lambda's pay-per-use and instant wake behavior with EC2's full control and persistent storage, using a disaggregated architecture where compute and storage scale independently.
+**Background**: Waste-heat reuse from computing hardware is an established idea: crypto miners have long used GPU rigs to heat homes and pools, and data centers increasingly explore heat recovery for district heating. GPU-as-a-Service models let owners rent out compute capacity, but GPU hardware depreciates quickly and inference demand is variable, making fixed residential installations a risky bet. Superheat's concept combines both trends by embedding rentable AI accelerators inside a household appliance.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://luma.com/qom1grcs">Tea Haus: Dedalus Labs x Janet AI · Luma</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Distributed_file_system_for_cloud">Distributed file system for cloud - Wikipedia</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform">Superheat touts prototype AI server that creates home hot ...</a></li>
+<li><a href="https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html">This $799-a-month water heater uses two RTX 4090s to heat ...</a></li>
+<li><a href="https://www.gadgetreview.com/this-15000-water-heater-uses-nvidia-gpus-to-run-ai-and-heat-your-shower">This $15,000 Water Heater Uses Nvidia GPUs to Run AI and Heat ...</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Commenters raised concerns about pricing competitiveness, with one noting their workload would cost $400/month versus $20/month on a Scaleway dedicated server, and another questioning differentiation in a crowded sandbox/VM space while suggesting the distributed filesystem (DedalusFS) could be the real differentiator. Others compared it to Fly.io Sprites and noted the trend of moving from 'cattle' to 'pets' in infrastructure.
+**Discussion**: Commenters largely rejected the economics, noting that $799/month (or even the $199 effective rate) far exceeds the cost of buying a top-tier heat pump water heater or several conventional electric units, and that the $600 earnings are an offset rather than profit. Others found the underlying idea worthwhile, citing a grandfather's RTX 1070 mining rigs used for winter heating and NYC bathhouses that heat pools with miners, while lamenting the waste of paying for cooling in one place and heating in another.
 
-**Tags**: `#cloud-computing`, `#serverless`, `#infrastructure`, `#distributed-systems`, `#show-hn`
+**Tags**: `#GPU-compute`, `#waste-heat-reuse`, `#AI-hardware`, `#energy-efficiency`, `#product-economics`
 
 ---
 
 <a id="item-16"></a>
-## [Scientists Still Can't Recreate the Stradivarius Sound](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html) ⭐️ 6.0/10
+## [Fly Sprites 2.0 powers sandboxed code execution for Datasette Agent](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) ⭐️ 6.0/10
 
-An Open Culture article examines why scientists have been unable to reproduce the distinctive sound of Stradivarius violins, sparking a Hacker News discussion with 154 comments. The thread features firsthand anecdotes from a semi-professional violinist and stories about identifying genuine and copy instruments. The enduring mystery highlights the limits of materials science and acoustics in reverse-engineering complex, centuries-old craftsmanship, and it fuels ongoing debate about whether the Stradivarius reputation is truly about sound or about prestige and player skill. It also illustrates how blind tests and modern luthiery challenge long-held assumptions about antique instruments. Research has focused on the chemistry of the classical varnish and its nanoparticle-containing ground coating, as well as the violin's low-frequency signature modes (A0, B1-, B1+) below 600 Hz. Blind experiments since the 19th century have often found no significant difference between Stradivari instruments and high-quality modern violins, and about 600 Stradivari violins remain today.
-
-hackernews · 1659447091 · Dec 15, 06:54 · [Discussion](https://news.ycombinator.com/item?id=50901760)
-
-**Background**: Antonio Stradivari was a 17th–18th century Italian luthier whose instruments are prized for their sound quality, though that reputation has been debated since the 19th century. Violin acoustics research dates back to figures like Felix Savart and Hermann von Helmholtz, and modern makers use acoustical measurements to document and develop instruments. The chemistry of the classical varnish and the wood treatment remain active areas of investigation.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Stradivarius">Stradivarius - Wikipedia</a></li>
-<li><a href="https://phys.org/news/2021-08-secret-stradivari-violin.html">The secret of the Stradivari violin confirmed</a></li>
-<li><a href="https://strad3d.org/st_4.html">Strad3D: Shapes of the Signature Modes</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters shared varied perspectives: a semi-professional violinist noted that Strads are notoriously hard to play and require acquired skill, while another cited blind tests suggesting professionals can't distinguish them from high-end modern violins. Others discussed the folklore of "Moonwood" harvested by lunar cycle and the tradition of Stradivarius instruments having sobriquets like Firebird and Messiah-Salabue.
-
-**Tags**: `#acoustics`, `#materials-science`, `#music`, `#science-communication`, `#hacker-news`
-
----
-
-<a id="item-17"></a>
-## [Blog Explores Gated Activations and Weight Pruning](https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/) ⭐️ 6.0/10
-
-Ian Barber published a blog post titled "This weight does not spark joy" that questions whether certain neural network weights are worth keeping, exploring gated activations and weight pruning as ways to decide what to discard. The post drew 16 comments, including a correction that modern models use SwiGLU rather than sigmoid gates and speculation about bitmask LoRA adapters. The discussion touches on model compression and parameter-efficient fine-tuning, two areas that directly affect the cost of training, storing, and deploying large neural networks. Even as a blog-level idea rather than a breakthrough, it highlights how gating mechanisms and pruning criteria shape which weights a model actually relies on. The post is a conceptual exploration rather than a reported experiment, and the community noted that its treatment of gated activations omits SwiGLU, the gated activation now standard in models such as LLaMA, DeepSeek, and PaLM. Commenters also observed that sigmoid gates are rarely used today because their gradients saturate, and speculated that bitmask-style adapters could make it easier to stack multiple LoRA adapters.
-
-hackernews · hasheddan · Dec 15, 14:54 · [Discussion](https://news.ycombinator.com/item?id=50905672)
-
-**Background**: Gated activations are components inside neural network layers that use one signal to control how much of another signal passes through, and SwiGLU is a widely adopted variant that projects the input twice, applies the Swish function to one copy, and multiplies the two element-wise. Weight pruning removes parameters from a trained network to reduce its size, while LoRA is a parameter-efficient fine-tuning method introduced by Microsoft researchers in 2021 that trains small low-rank adapter matrices instead of updating all model weights.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://saeedmehrang.github.io/blogs/language-modeling/llm-2025-overview/swiglu/">SwiGLU: The Activation Function Powering Modern LLMs</a></li>
-<li><a href="https://en.wikipedia.org/wiki/LoRA_(machine_learning)">LoRA (machine learning) - Wikipedia</a></li>
-<li><a href="https://aiunderstanding.org/learn/swiglu-and-gated-activations">SwiGLU and Gated Activations Explained | AI Understanding</a></li>
-
-</ul>
-</details>
-
-**Discussion**: Commenters clarified that "spark joy" references Marie Kondo's decluttering book, and one noted that the post misses SwiGLU, the most commonly used gated activation today, arguing that sigmoid activations are avoided because their gradients saturate. Others speculated about bitmask adapters making it easier to stack multiple LoRA adapters and joked about a looping mask being next.
-
-**Tags**: `#neural-networks`, `#machine-learning`, `#gated-activations`, `#model-compression`, `#LoRA`
-
----
-
-<a id="item-18"></a>
-## [Datasette Agent gains Fly Sprites sandboxed code execution plugin](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) ⭐️ 6.0/10
-
-Simon Willison released the datasette-agent-sandbox-sprites plugin, the first backend for his planned datasette-agent-sandbox abstraction, and demoed it in an Advent Day 15 video alongside Fly.io's Sprites 2.0 release. The plugin lets Datasette Agent safely execute arbitrary code for tasks like importing data and running cleanup operations that SQL alone cannot express. Sandboxed code execution is a key safety pattern for AI agents, and this plugin gives Datasette Agent a concrete way to run untrusted or generated code without exposing the host environment. It also establishes a reusable sandbox abstraction that could support other backends beyond Fly Sprites. The plugin is the first implementation of the general datasette-agent-sandbox interface, and the demo targets use cases such as importing arbitrary data and data cleanup that cannot be handled by SQL queries alone. Willison notes that Fly.io has sponsored his work in the past but that this video was not compensated and he does not do sponsored content.
+Simon Willison released the datasette-agent-sandbox-sprites plugin (version 0.1a0) alongside a demo video for Advent Day 15, showing Datasette Agent executing code inside Fly.io's newly launched Sprites 2.0 sandbox. The plugin is the first backend for a planned general datasette-agent-sandbox abstraction. Sandboxed code execution lets AI agents handle tasks that SQL alone cannot express, such as importing arbitrary data and running data cleanup operations, while keeping untrusted code isolated from the host. This plugin gives Datasette Agent users a practical, hardware-isolated execution path and establishes a pluggable sandbox interface that other backends can implement. Sprites are persistent, hardware-isolated Linux microVMs billed by the second and free when idle, with checkpoint and restore for the whole environment. The plugin is an early alpha (0.1a0), and Willison notes that Fly.io has sponsored his work in the past but that this video was not compensated.
 
 rss · Simon Willison · Dec 15, 23:54
 
-**Background**: Datasette is an open-source tool for exploring and publishing data, and Datasette Agent is an extensible AI assistant built on top of it that can be extended through plugins. Fly.io's Sprites are persistent, hardware-isolated Linux VMs designed for AI agents and untrusted code, billed by the second and free when idle, with checkpointing and restore support. Sandboxed code execution lets an agent write and run code to adapt to a task rather than relying only on pre-built tools.
+**Background**: Datasette is an open-source tool for exploring and publishing data, and Datasette Agent extends it with an AI agent that can query and manipulate datasets. Fly.io's Sprites product provides disposable or persistent Linux computers designed for AI agents and untrusted code, and Sprites 2.0 is an upgraded version of that sandboxing service. Sandboxed code execution is a common pattern in agent systems because it lets the model write and run code adaptively rather than relying on pre-built tools for every task.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://fly.io/sprites/">Sprites by Fly.io | Linux computers for agents</a></li>
 <li><a href="https://docs.fly.io/sprites">Sprites Overview - Fly.io</a></li>
-<li><a href="https://datasette.io/blog/2026/datasette-agent/">Datasette Agent, an extensible AI assistant for Datasette</a></li>
+<li><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/">Release: datasette-agent-sandbox-sprites 0.1a0</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#datasette`, `#sandboxing`, `#ai-agents`, `#fly-io`, `#code-execution`
+**Tags**: `#sandboxing`, `#datasette`, `#fly-io`, `#ai-agents`, `#code-execution`
 
 ---
 
-<a id="item-19"></a>
+<a id="item-17"></a>
 ## [Sarah Drasner: AI Has Changed the Calculus for WebAssembly](https://simonwillison.net/2026/Dec/14/sarah-drasner/) ⭐️ 6.0/10
 
-In a blog post titled "Recalculating How We Use WebAssembly," Sarah Drasner argues that AI has absorbed much of the toolchain and FFI/binding friction that previously kept teams away from targeting WASM, while simultaneously creating a large new demand for fast, portable sandboxes. She contends that teams no longer need a Google-sized platform team to justify WASM, and that it is worth a fresh look for plugin systems, edge compute, multi-client shared logic, and sandboxes for agent-generated code. The argument reframes WebAssembly's adoption barrier as a tooling problem that AI coding assistants can largely solve, potentially reopening WASM as a practical option for smaller teams. It also positions WASM as a security primitive for the emerging wave of AI agents that execute generated code, an area where containers and microVMs are often considered heavyweight. Drasner's post is a short, high-level argument rather than a technical benchmark, and the excerpt cited by Simon Willison contains no performance numbers or implementation specifics. The claim rests on two premises: AI tooling lowers the cost of writing bindings and build pipelines, and agent-generated code needs isolation that WASM can provide with low startup overhead.
+In a blog post titled "Recalculating How We Use WebAssembly," Sarah Drasner argues that AI now absorbs much of the toolchain and FFI/binding friction that previously kept teams from targeting WASM, while simultaneously creating a large new demand for fast, portable sandboxes. She contends that teams no longer need a Google-sized platform team to justify WASM, and that anyone building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code should take a fresh look. The argument reframes WebAssembly's adoption barrier as an economic and tooling problem rather than a technical one, suggesting that AI-assisted development could unlock WASM for a much broader set of teams. It also positions WASM as a natural isolation layer for the growing volume of AI agent-generated code, a concern that containers and microVMs handle less efficiently. Drasner's claim is a qualitative argument rather than a benchmarked result, and it rests on the premise that AI tooling can reliably handle WASM toolchains and FFI bindings. The post is a short opinion piece with no accompanying data, and it targets specific use cases: plugin systems, edge compute, multi-client shared logic, and agent-code sandboxes.
 
 rss · Simon Willison · Dec 14, 23:01
 
-**Background**: WebAssembly (WASM) is a portable binary instruction format originally designed for the browser, now also used server-side and at the edge. Its sandboxed execution model and near-native speed make it attractive for running untrusted code, but historically teams faced friction from toolchains, language bindings, and foreign function interface (FFI) work. With AI agents increasingly generating and executing code, sandboxing that code has become a pressing security concern, and WASM is being explored as a lightweight alternative to containers and microVMs.
+**Background**: WebAssembly (WASM) is a portable binary instruction format originally designed to run near-native code in browsers, and it is increasingly used outside the browser for serverless and edge functions, plugin systems, and sandboxed execution. Historically, teams were deterred by the complexity of compiling languages to WASM and by FFI/binding work needed to interoperate with host environments, which often required dedicated platform engineering resources. WASI, the system interface standard for WASM outside the browser, remains less mature than container runtimes, so WASM is generally positioned as a complement to containers rather than a replacement.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://developer.nvidia.com/blog/sandboxing-agentic-ai-workflows-with-webassembly/">Sandboxing Agentic AI Workflows with WebAssembly</a></li>
+<li><a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/">Recalculating How We Use WebAssembly - sarah.dev</a></li>
 <li><a href="https://thenewstack.io/webassembly-sandboxing-ai-agents/">WebAssembly could solve AI agents' most dangerous security ...</a></li>
-<li><a href="https://www.agentpatterns.ai/security/wasm-sandbox-agent-code-execution/">In-Process WebAssembly Sandboxes for Agent-Generated Code</a></li>
+<li><a href="https://codeoxi.com/blog/webassembly-beyond-the-browser">WebAssembly in 2026: Wasm Beyond the Browser Guide — CodeOxi</a></li>
 
 </ul>
 </details>
